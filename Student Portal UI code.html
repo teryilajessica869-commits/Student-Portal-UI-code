@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+        }
+
+        /* Header */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        /* Layout */
+        .container {
+            display: flex;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 220px;
+            background-color: #34495e;
+            color: white;
+            height: 100vh;
+            padding-top: 20px;
+        }
+
+        .sidebar a {
+            display: block;
+            color: white;
+            padding: 12px;
+            text-decoration: none;
+        }
+
+        .sidebar a:hover {
+            background-color: #1abc9c;
+        }
+
+        /* Main Content */
+        .main {
+            flex: 1;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        /* Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #2c3e50;
+            color: white;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Student Portal</h1>
+        <p>Welcome,Ty Jess</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <a href="#">Dashboard</a>
+            <a href="#">Courses</a>
+            <a href="#">Results</a>
+            <a href="#">Profile</a>
+            <a href="#">Logout</a>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main">
+
+            <!-- Dashboard -->
+            <div class="card">
+                <h2>Dashboard</h2>
+                <p>Total Courses: 5</p>
+                <p>Completed: 2</p>
+                <p>Pending: 3</p>
+            </div>
+
+            <!-- Courses -->
+            <div class="card">
+                <h2>My Courses</h2>
+                <ul>
+                    <li>Web Development</li>
+                    <li>Mathematics</li>
+                    <li>Physics</li>
+                    <li>Python Programming</li>
+                </ul>
+            </div>
+
+            <!-- Results Table -->
+            <div class="card">
+                <h2>Results</h2>
+                <table>
+                    <tr>
+                        <th>Course</th>
+                        <th>Score</th>
+                        <th>Grade</th>
+                    </tr>
+                    <tr>
+                        <td>Web Development</td>
+                        <td>85</td>
+                        <td>A</td>
+                    </tr>
+                    <tr>
+                        <td>Mathematics</td>
+                        <td>78</td>
+                        <td>B</td>
+                    </tr>
+                    <tr>
+                        <td>Physics</td>
+                        <td>90</td>
+                        <td>A</td>
+                    </tr>
+                </table>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
